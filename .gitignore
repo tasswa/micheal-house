@@ -1,0 +1,10 @@
+data/
+.env*
+node_modules/
+backup/
+*.sqlite*
+*.db*
+*.zip
+*.pem
+*.key
+node_modules/
